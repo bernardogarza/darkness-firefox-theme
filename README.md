@@ -9,4 +9,4 @@ Keeps Aura’s purple (`#a277ff`) and mint (`#61ffca`) accents, but pushes chrom
 
 ## Credits
 
-Original theme by [Dalton Menezes](https://github.com/daltonmenezes) — [aura-theme](https://github.com/daltonmenezes/aura-theme).
+Original theme by [Dalton Menezes](https://github.com/daltonmenezes) - [aura-theme](https://github.com/daltonmenezes/aura-theme).
